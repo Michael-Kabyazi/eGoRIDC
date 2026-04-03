@@ -1,0 +1,4 @@
+# Deny access to uploads directory
+Options -Indexes
+Order Deny,Allow
+Deny from all
